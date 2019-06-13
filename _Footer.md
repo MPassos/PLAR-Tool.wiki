@@ -5,4 +5,4 @@
 
 [home]: https://github.com/MPassos/PLAR-Tool
 [tutorial]: https://github.com/MPassos/PLAR-Tool/wiki/Tutorial
-[usermanual]: TBD.
+[usermanual]: https://github.com/MPassos/PLAR-Tool/wiki/User-manual
