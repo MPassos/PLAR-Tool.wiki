@@ -4,5 +4,5 @@
 * [User manual][usermanual]
 
 [home]: https://github.com/MPassos/PLAR-Tool
-[tutorial]: TBD.
+[tutorial]: https://github.com/MPassos/PLAR-Tool/wiki/Tutorial
 [usermanual]: TBD.
