@@ -9,9 +9,9 @@
  
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_02.png" width="350">
 
-3. Right click on the extract graph and select **Export** option:
+3. Right click on the extracted graph and select **Export** option:
 
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_03.png" width="250">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_03.png" width="290">
 
 4. Change the graphic type to **TGF**, define the file location, define the graph name (by default the name is set to graphics.tgf. Be careful to avoid overwrite existing files), and click on the **Finish** button:
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_04.png" width="550">
