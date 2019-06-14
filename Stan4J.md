@@ -13,5 +13,7 @@
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_03.png" width="250">
 
-4. Change the graphic type to **TGF**, define the graph name (by default graphics.tgf be careful to avoid subscriptions of existing files), and click on the **Finish** button:
+4. Change the graphic type to **TGF**, define the file location, define the graph name (by default the name is set to graphics.tgf. Be careful to avoid overwrite existing files), and click on the **Finish** button:
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_04.png" width="550">
+
+5. **Expected Results:** TGF file recorded in the defined folder. The same location will be used in the PLAR-tool.
