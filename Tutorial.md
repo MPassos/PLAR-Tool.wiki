@@ -15,9 +15,9 @@ Additional information:
 ```
 
 2. Exporting the variants structural information extracted with Stan4J.
-- Follow the steps describe in [this guideline](stan4j).
+- Follow the steps described in [this guideline](stan4j).
 - For more information about dependency analysis using Stan4J, check the following [link.](http://stan4j.com/dean/)
 
 3. Running the PLAR-tool
 - Download the [PLAR-tool latest version.](https://github.com/MPassos/PLAR-Tool/releases)
-- Follow the steps describe in [this guideline](plartool)
+- Follow the steps described in [this guideline](plartool)
