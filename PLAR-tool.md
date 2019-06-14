@@ -2,8 +2,8 @@
 Following, organize the guideline in these steps:
 - [Comparing two variants](#comparing-two-variants);
 - [Comparing more than two variants](#comparing-more-than-two-variants);
--
--
+- [Undestanding the metrics report](#undestanding-the-metrics-report);
+- [Describing PLAR tool outputs](#describing-PLAR-tool-outputs);
 
 ## Comparing two variants
 **Pre-conditions:** Perform steps 1 and 2 of the [tutorial](tutorial). Extract at least two graphs for two different variants.
@@ -34,5 +34,5 @@ Following, organize the guideline in these steps:
 ## Undestanding the metrics report
 TBD.
 
-## Describing the outputs
+## Describing PLAR tool outputs
 TBD.
