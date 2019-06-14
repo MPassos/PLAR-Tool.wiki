@@ -1,7 +1,7 @@
 # Running the PLAR tool
 Following, organize the guideline in these steps:
 - [Comparing two variants](#comparing-two-variants);
--
+- [Comparing more than two variants](#comparing-more-than-two-variants);
 -
 -
 
