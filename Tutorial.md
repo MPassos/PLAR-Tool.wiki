@@ -1,4 +1,7 @@
-TBD.
+Following, we describe how to use the PLAR-tool in a simple 3-step-way: 
+- The first step suggest the use of [Stan4J](http://stan4j.com) tool to support the information extraction process. We also performed empirical studies with [Analizo](http://analizo.org/) and [Understand](https://scitools.com). We will publish the findings soon. 
+- The second step focus on exporting and organising the recovered information in a folder. 
+- The third step focus on running PLAR-tool and describing the output generated.
 
 PLAR-tool uses [trivial graph format (*.tgf)](https://en.wikipedia.org/wiki/Trivial_Graph_Format) as input:
 ```java
