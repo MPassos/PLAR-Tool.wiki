@@ -5,9 +5,12 @@
 
 1. TBD.
 
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_05.png" width="550">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_05.png" width="450">
 
-2. **Expected Result:** TBD.
+2. TBD.
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_06.png" width="450">
+
+3. **Expected Result:** TBD.
 
 
 ## Comparing more than two variants
@@ -15,9 +18,13 @@ TBD.
 
 1. TBD.
 
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_07.png" width="550">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_07.png" width="450">
 
-2. **Expected Result:** TBD.
+2. TBD.
+
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_06.png" width="450">
+
+3. **Expected Result:** TBD.
 
 ## Undestanding the metrics report
 TBD.
