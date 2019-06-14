@@ -3,6 +3,8 @@ Following, we describe how to use the PLAR-tool in a simple 3-step-way:
 1. To extract PLAR-input in automated way, we suggest the installation and use of [Stan4J.](http://stan4j.com):
 - [Installing Stan4J as Eclipse plugin](http://stan4j.com/download/ide/), or
 - [Download standalone version of Stan4j](http://stan4j.com/download/app/)
+
+Additional information:
 - We also performed empirical studies with [Analizo](http://analizo.org/) and [Understand](https://scitools.com). We will publish the findings soon.
 - The tool support in this step is not mandatory. To perform manual description use the following input. 
 - PLAR-tool uses [trivial graph format (*.tgf)](https://en.wikipedia.org/wiki/Trivial_Graph_Format):
