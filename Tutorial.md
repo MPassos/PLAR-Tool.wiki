@@ -8,10 +8,11 @@ PLAR-tool uses [trivial graph format (*.tgf)](https://en.wikipedia.org/wiki/Triv
 1 2  //class_A calls class_B
 ```
 
-To extract PLAR-input in automated way, we suggest the installation and use of [Stan4J.](http://stan4j.com):
+1. To extract PLAR-input in automated way, we suggest the installation and use of [Stan4J.](http://stan4j.com):
 - [Installing Stan4J as Eclipse plugin](http://stan4j.com/download/ide/), or
 - [Download standalone version of Stan4j](http://stan4j.com/download/app/)
 
-Exporting the variants structural information extracted with Stan4J
-
+2. Exporting the variants structural information extracted with Stan4J
 For more information about dependency analysis using Stan4J, check the following [link.](http://stan4j.com/dean/)
+
+3. Running the PLAR-tool
