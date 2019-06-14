@@ -1,6 +1,6 @@
 # Extracting the structural information with Stan4J
 
-**Pre-conditions:** Source code project added in Eclipse (with Stan4J plugin already installed) or added in Stan4J standalone version (Step 1 of the tutorial).
+**Pre-conditions:** Source code of the project added in Eclipse (with Stan4J plugin already installed) or added in Stan4J standalone version (Step 1 of the tutorial).
 
 1. Right click on the project to extract the information and select **Run as** > **Structure Analysis**
 
