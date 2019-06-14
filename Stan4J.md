@@ -13,5 +13,5 @@
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_03.png" width="250">
 
-4. Select the graphic type to **TGF** and define the graph name:
+4. Change the graphic type to **TGF**, define the graph name (by default graphics.tgf be careful to avoid subscriptions of existing files), and click on the **Finish** button:
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_04.png" width="550">
