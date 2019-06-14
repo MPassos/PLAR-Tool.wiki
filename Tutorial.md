@@ -6,8 +6,7 @@ Following, we describe how to use the PLAR-tool in a simple 3-step-way:
 
 Additional information:
 - We also performed empirical studies with [Analizo](http://analizo.org/) and [Understand](https://scitools.com). We will publish the findings soon.
-- The tool support in this step is not mandatory. To perform manual description use the following input. 
-- PLAR-tool uses [trivial graph format (*.tgf)](https://en.wikipedia.org/wiki/Trivial_Graph_Format):
+- The tool support in this step is not mandatory. To perform manual description or develop converters use the following input format. PLAR-tool uses [trivial graph format (*.tgf)](https://en.wikipedia.org/wiki/Trivial_Graph_Format):
 ```java
 1 class_A  //class A
 2 class_B  //class B
