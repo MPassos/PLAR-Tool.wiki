@@ -14,7 +14,7 @@
 
 
 ## Comparing more than two variants
-TBD.
+**Pre-conditions:** Perform steps 1 and 2 of the [tutorial](tutorial). Extract more than two graphs for different variants.
 
 1. TBD.
 
