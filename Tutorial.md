@@ -20,4 +20,4 @@ Additional information:
 
 3. Running the PLAR-tool
 - Download the [PLAR-tool latest version.](https://github.com/MPassos/PLAR-Tool/releases)
-- Follow the steps described in [this guideline](plartool)
+- Follow the steps described in [this guideline](plar-tool)
