@@ -1,4 +1,9 @@
 # Running the PLAR tool
+Following, organize the guideline in these steps:
+- [Comparing two variants](comparing-two-variants);
+-
+-
+-
 
 ## Comparing two variants
 **Pre-conditions:** Perform steps 1 and 2 of the [tutorial](tutorial). Extract at least two graphs for two different variants.
