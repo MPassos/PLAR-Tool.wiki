@@ -1,5 +1,7 @@
 # Extracting the structural information with Stan4J
 
+**Pre-conditions:** Source code project added in Eclipse (with Stan4J plugin already installed) or added in Stan4J standalone version (Step 1 of the tutorial).
+
 1. Right click on the project to extract the information and select **Run as** > **Structure Analysis**
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_01.png" width="650">
