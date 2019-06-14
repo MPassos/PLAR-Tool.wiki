@@ -8,14 +8,21 @@ We organized the guideline in these following steps:
 ## Comparing two variants
 **Pre-conditions:** Perform steps 1 and 2 of the [tutorial](tutorial). Extract at least two graphs for two different variants.
 
-1. TBD.
+1. Execute the [PLAR-tool executable](https://github.com/MPassos/PLAR-Tool/releases). By default the PLAR-tool opens in the option to merge two variants.
+2. Select Product 1 **Choose...** button to define the first variant.
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_05.png" width="450">
 
-2. TBD.
+3. Browser to the folder with the extracted files. Select the extracted *.tgf file for variant 1. Click on the **Open** button:
+
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_06.png" width="450">
 
-3. **Expected Result:** TBD.
+4. Select Product 2 **Choose...** button to define the second variant.
+5. Browser to the folder with the extracted files. Select the extracted *.tgf file for variant 2. Click on the **Open** button.
+
+6. After defining the two variants, click on the **Merge Products** button.
+
+7. **Expected Result:** TBD.
 
 
 ## Comparing more than two variants
