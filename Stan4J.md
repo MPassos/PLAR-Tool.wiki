@@ -1,11 +1,17 @@
 # Extracting the structural information with Stan4J
 
-By clicking on the Eclipse **Help** option, select **Install New Software...**
+1. Right click on the project to extract the information and select **Run as** > **Structure Analysis**
 
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_01.png" width="250">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_01.png" width="650">
 
 
+2. The result of the analysis will be present in the Stan4j Eclipse plugin Structure Analysis Perspective:
+ 
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_02.png" width="350">
 
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_02.png" width="650">
+3. Right click on the extract graph and select **Export** option:
 
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_03.png" width="650">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_03.png" width="250">
+
+4. Select the graphic type to **TGF** and define the graph name:
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_04.png" width="550">
