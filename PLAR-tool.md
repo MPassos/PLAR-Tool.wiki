@@ -89,6 +89,8 @@ TBD.
 
 ### Product Line Architecture (with variability representation)
 TBD.
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_2.png" width="450">
 
 ### UML class diagram
 TBD.
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_3.png" width="450">
