@@ -32,7 +32,7 @@ We organized the guideline in these following steps:
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_06_1.png" width="450">
 
-7. **Expected Result:** TBD.
+7. **Expected Result:** Design Structure Matrix (DSM), Metrics Report, Nodes and Dependencies Report, Graph (with variability representation), and UML class diagram.
 
 
 ## Comparing more than two variants
@@ -58,7 +58,7 @@ We organized the guideline in these following steps:
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_07_1.png" width="450">
 
-6. **Expected Result:** TBD.
+6. **Expected Result:** Design Structure Matrix (DSM), Metrics Report, Nodes and Dependencies Report, Graph (with variability representation), and UML class diagram.
 
 ## Undestanding the metrics report
 TBD.
