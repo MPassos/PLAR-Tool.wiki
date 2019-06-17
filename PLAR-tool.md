@@ -66,8 +66,8 @@ TBD.
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_1.png" width="250">
 
 The PLAR-tool outputs are organized as follows:
-- [Design Structure Matrix (DSM)](#design-structure-matrix-(dsm));
-- [Comparing more than two variants](#comparing-more-than-two-variants);
+- [Design Structure Matrix (DSM)](##design-structure-matrix-(dsm));
+- [Metrics Report](#metrics-report);
 - [Describing PLAR tool outputs](#describing-PLAR-tool-outputs).
 
 ### Design Structure Matrix (DSM)
