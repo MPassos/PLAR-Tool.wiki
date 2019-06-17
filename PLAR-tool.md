@@ -63,13 +63,21 @@ We organized the guideline in these following steps:
 ## Describing PLAR tool outputs
 TBD.
 
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_1.png" width="450">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_1.png" width="250">
 
 ### Design Structure Matrix (DSM)
 TBD.
 
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_4.png" width="450">
+
+
 ### Metrics Report
 TBD.
+
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_5.png" width="450">
+
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_6.png" width="460">
+
 
 ### Nodes and Dependencies Report
 TBD.
