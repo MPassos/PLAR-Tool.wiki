@@ -38,15 +38,27 @@ We organized the guideline in these following steps:
 ## Comparing more than two variants
 **Pre-conditions:** Perform steps 1 and 2 of the [tutorial](tutorial). Extract more than two graphs for different variants.
 
-1. TBD.
+1. Execute the [PLAR-tool executable](https://github.com/MPassos/PLAR-Tool/releases). By default the PLAR-tool opens in the option to merge two variants.
+
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_05.png" width="450">
+
+2. Select the **PLA Recovery** option:
+
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_05_3.png" width="450">
+
+3. Select the **Choose Folder** to define the folder with the extracted files.
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_07.png" width="450">
 
-2. TBD.
+4. Browser to the folder with the extracted files. Select the extracted *.tgf files. Click on the **Open** button.
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_06.png" width="450">
 
-3. **Expected Result:** TBD.
+5. Select the **Merge** button.
+
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_07_1.png" width="450">
+
+6. **Expected Result:** TBD.
 
 ## Undestanding the metrics report
 TBD.
