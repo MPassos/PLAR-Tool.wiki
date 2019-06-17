@@ -26,7 +26,11 @@ We organized the guideline in these following steps:
 
 5. Browser to the folder with the extracted files. Select the extracted *.tgf file for variant 2. Click on the **Open** button.
 
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_06.png" width="450">
+
 6. After defining the two variants, click on the **Merge Products** button.
+
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_06_1.png" width="450">
 
 7. **Expected Result:** TBD.
 
