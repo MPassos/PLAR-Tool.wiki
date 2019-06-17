@@ -2,8 +2,7 @@
 We organized the guideline in these following steps:
 - [Comparing two variants](#comparing-two-variants);
 - [Comparing more than two variants](#comparing-more-than-two-variants);
-- [Describing PLAR tool outputs](#describing-PLAR-tool-outputs);
-- [Understanding the metrics report](#undestanding-the-metrics-report).
+- [Describing PLAR tool outputs](#describing-PLAR-tool-outputs).
 
 
 ## Comparing two variants
@@ -59,10 +58,23 @@ We organized the guideline in these following steps:
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_07_1.png" width="450">
 
-6. **Expected Result:** Design Structure Matrix (DSM), Metrics Report, Nodes and Dependencies Report, Graph (with variability representation), and UML class diagram.
+6. **Expected Result:** Design Structure Matrix (DSM), Metrics Report, Nodes and Dependencies Report, Product Line Architecture (with variability representation), and UML class diagram.
 
 ## Describing PLAR tool outputs
 TBD.
 
-## Understanding the metrics report
+### Design Structure Matrix (DSM)
 TBD.
+
+### Metrics Report
+TBD.
+
+### Nodes and Dependencies Report
+TBD.
+
+### Product Line Architecture (with variability representation)
+TBD.
+
+### UML class diagram
+TBD.
+
