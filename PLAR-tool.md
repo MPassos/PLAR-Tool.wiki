@@ -2,8 +2,9 @@
 We organized the guideline in these following steps:
 - [Comparing two variants](#comparing-two-variants);
 - [Comparing more than two variants](#comparing-more-than-two-variants);
-- [Undestanding the metrics report](#undestanding-the-metrics-report);
 - [Describing PLAR tool outputs](#describing-PLAR-tool-outputs);
+- [Undestanding the metrics report](#undestanding-the-metrics-report).
+
 
 ## Comparing two variants
 **Pre-conditions:** Perform steps 1 and 2 of the [tutorial](tutorial). Extract at least two graphs for two different variants.
@@ -60,8 +61,8 @@ We organized the guideline in these following steps:
 
 6. **Expected Result:** Design Structure Matrix (DSM), Metrics Report, Nodes and Dependencies Report, Graph (with variability representation), and UML class diagram.
 
-## Undestanding the metrics report
+## Describing PLAR tool outputs
 TBD.
 
-## Describing PLAR tool outputs
+## Understanding the metrics report
 TBD.
