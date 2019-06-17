@@ -63,6 +63,8 @@ We organized the guideline in these following steps:
 ## Describing PLAR tool outputs
 TBD.
 
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_1.png" width="450">
+
 ### Design Structure Matrix (DSM)
 TBD.
 
@@ -77,4 +79,3 @@ TBD.
 
 ### UML class diagram
 TBD.
-
