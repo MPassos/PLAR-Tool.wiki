@@ -75,12 +75,17 @@ TBD.
 TBD.
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_5.png" width="450">
-
+...
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_6.png" width="460">
-
+...
 
 ### Nodes and Dependencies Report
 TBD.
+
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_7.png" width="450">
+...
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_8.png" width="460">
+...
 
 ### Product Line Architecture (with variability representation)
 TBD.
