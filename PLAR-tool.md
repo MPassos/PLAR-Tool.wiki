@@ -66,11 +66,13 @@ TBD.
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_1.png" width="250">
 
 The PLAR-tool outputs are organized as follows:
-- [Design Structure Matrix (DSM)](##design-structure-matrix-(dsm));
+- [Design Structure Matrix (DSM)](#dsm);
 - [Metrics Report](#metrics-report);
-- [Describing PLAR tool outputs](#describing-PLAR-tool-outputs).
+- [Nodes and Dependencies Report](#nodes-and-dependencies-report);
+- [Product Line Architecture (PLA)](#pla);
+- [UML class diagram](#uml-class-diagram).
 
-### Design Structure Matrix (DSM)
+### DSM
 TBD.
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_4.png" width="450">
@@ -98,10 +100,10 @@ TBD.
 
 ...
 
-### Product Line Architecture (with variability representation)
+### PLA
 TBD.
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_2.png" width="850">
 
-### UML class diagram (with variability representation)
+### UML class diagram
 TBD.
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_3.png" width="850">
