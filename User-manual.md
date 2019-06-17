@@ -13,7 +13,7 @@ public class Class_A {
 }
 ```
 
-
+Next, we implemented the _Class_B_ constructor and the method _foo()_. We grouped classes _Class_A_ and _Class_B_ in the _package_X_.
 ```java
 package package_X;
 
