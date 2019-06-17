@@ -61,9 +61,9 @@ We organized the guideline in these following steps:
 6. **Expected Result:** Design Structure Matrix (DSM), Metrics Report, Nodes and Dependencies Report, Product Line Architecture (with variability representation), and UML class diagram.
 
 ## Describing PLAR tool outputs
-TBD.
+The PLAR-tool output index.html summarises the tool's output.
 
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_1.png" width="250">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_1.png" width="320">
 
 The PLAR-tool outputs are organized as follows:
 - [Design Structure Matrix (DSM)](#dsm);
