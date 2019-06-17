@@ -3,7 +3,7 @@ We organized the guideline in these following steps:
 - [Comparing two variants](#comparing-two-variants);
 - [Comparing more than two variants](#comparing-more-than-two-variants);
 - [Describing PLAR tool outputs](#describing-PLAR-tool-outputs);
-- [Undestanding the metrics report](#undestanding-the-metrics-report).
+- [Understanding the metrics report](#undestanding-the-metrics-report).
 
 
 ## Comparing two variants
