@@ -1,5 +1,10 @@
 We create a simple example is to illustrate our PLA recovery approach. Next, we present two fictitious variants. Variant_1 was initially developed from scratch and then Variant_2 was developed by reusing the former variant using opportunistic reuse. The approach steps are presented in the following subsections.
 
+- [Variant_1 source code analysis and extraction](#variant_1-source-code-analysis-and-extraction)
+- [Variant_2 source code analysis and extraction](#variant_2-source-code-analysis-and-extraction)
+- [Merge](#merge)
+
+
 ## Variant_1 source code analysis and extraction
 We implemented a class called _Class_A_ that calls the method _foo()_ implemented by _Class_B}_.
 ```java
@@ -24,3 +29,9 @@ public class Class_B {
 		return 0; }
 }
 ```
+
+## Variant_2 source code analysis and extraction
+TBD.
+
+## Merge with PLAR tool
+TBD.
