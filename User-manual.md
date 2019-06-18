@@ -42,8 +42,8 @@ Next, we describe the *.tgf file with Variant_1 package information:
 #
 ```
 
-Visual representation
-<img>
+Visual representation of the extracted package information:
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Variant_1_packages.png" width="450">
 
 
 Next, we describe the *.tgf file with Variant_1 class information:
@@ -99,6 +99,9 @@ Next, we describe the *.tgf file with Variant_2 package information:
 #
 1 2 2
 ```
+
+Visual representation of the extracted package information:
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Variant_2_packages.png" width="450">
 
 Next, we describe the *.tgf file with Variant_2 class information:
 ```java
