@@ -135,13 +135,13 @@ The PLAR-tool outputs are organized as follows:
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Metrics_packages.png" width="250">
 
 #### Nodes and Dependencies Report packages
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Report_packages.png" width="250">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Report_packages.png" width="350">
 
 #### PLA packages
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/mergedgraph_packages.png" width="150">
 
 #### UML class diagram packages
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/umlclassdiagram_packages.png" width="150">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/umlclassdiagram_packages.png" width="130">
 
 ### Extracted PLA, classes analysis
 The PLAR-tool outputs are organized as follows:
