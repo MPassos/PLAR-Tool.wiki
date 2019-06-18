@@ -266,4 +266,4 @@ Visual representation created using [PlantUML](http://plantuml.com/)
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_3.png" width="850">
 
 ## For more information
-These guidelines were helpful to you somehow? How can we improve it and provide information that you need? Please send your comments and suggestions to [Crescencio Lima](mailto:crescencio@gmail.com).
+Did these guidelines help you somehow? How can we improve it and provide information that you need? Please send your comments and suggestions to [Crescencio Lima](mailto:crescencio@gmail.com).
