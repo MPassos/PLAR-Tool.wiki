@@ -68,7 +68,7 @@ digraph G {
 }
 ```
 
-Visual representation
+Visual representation created using [graphviz](http://graphviz.org/)
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/mergedgraph_classes.png" width="250">
 
@@ -94,6 +94,6 @@ Visual representation
 @enduml
 ```
 
-Visual representation
+Visual representation created using [PlantUML](http://plantuml.com/)
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/umlclassdiagram_classes.png" width="230">
