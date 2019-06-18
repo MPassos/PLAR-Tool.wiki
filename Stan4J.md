@@ -19,3 +19,6 @@
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_04.png" width="550">
 
 5. **Expected Result:** TGF file recorded in the defined folder. The same location will be used in the PLAR-tool.
+
+## For more information
+Did this guideline was helpful to you somehow? How can we improve it and provide information that you need? Please send your comments and suggestions to [Crescencio Lima](mailto:crescencio@gmail.com).
