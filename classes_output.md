@@ -11,7 +11,28 @@ The PLAR-tool outputs are organized as follows:
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/DSM_classes.png" width="150">
 
 #### Metrics Report classes
+```java
+COMPONENT METRICS
+SSC:0.33333334
+SVC:0.6666667
+COMMON COMPONENTS TOTAL:1
+VARIABILITY COMPONENTS TOTAL:2
 
+RELATION METRICS
+RSSC:0.0
+RSVC:1.0
+COMMON RELATIONS TOTAL:0
+VARIABILITY RELATIONS TOTAL:2
+
+CRR FOR EACH COMPONENT
+Class_A CRR:50.0
+Class_B CRR:100.0
+Class_C CRR:50.0
+
+CRR FOR EACH RELATION
+Class_A Class_B CRR:50.0
+Class_B Class_C CRR:50.0
+```
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Metrics_classes.png" width="250">
 
 #### Nodes and Dependencies Report classes
