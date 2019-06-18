@@ -124,4 +124,4 @@ Run the [PLAR-tool executable](https://github.com/MPassos/PLAR-Tool/releases). F
 - [Extracted PLA, classes analysis](classes_output)
 
 ## For more information
-This user manual was helpful to you somehow? How can we improve it and provide information that you need? Please send your comments and suggestions to [Crescencio Lima](mailto:crescencio@gmail.com).
+Did this user manual help you somehow? How can we improve it and provide information that you need? Please send your comments and suggestions to [Crescencio Lima](mailto:crescencio@gmail.com).
