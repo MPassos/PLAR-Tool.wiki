@@ -33,7 +33,7 @@ public class Class_B {
 ```
 
 ### Extracting the trivial graph (*.tgf) of Variant_1 with Stan4J
-We extract the information in packages and classes.
+We extract the information in packages and classes. Follow the steps described in [this guideline](stan4j).
 
 Next, we describe the *.tgf file with Variant_1 package information:
 ```java
@@ -90,7 +90,7 @@ public class Class_C {
 ```
 
 ### Extracting the trivial graph (*.tgf) of Variant_2 with Stan4J
-We extract the information in packages and classes.
+We extract the information in packages and classes. Follow the steps described in [this guideline](stan4j).
 
 Next, we describe the *.tgf file with Variant_2 package information:
 ```java
