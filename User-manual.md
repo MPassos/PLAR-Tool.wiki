@@ -56,7 +56,7 @@ Next, we describe the *.tgf file with Variant_1 class information:
 
 Visual representation of the extracted class information:
 
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Variant_1_classes.png" width="150">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Variant_1_classes.png" width="180">
 
 
 ## Variant_2 source code analysis and extraction
