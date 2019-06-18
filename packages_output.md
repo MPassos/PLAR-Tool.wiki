@@ -10,13 +10,41 @@ The PLAR-tool outputs are organized as follows:
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/DSM_packages.png" width="150">
 
 #### Metrics Report packages
+
+```java
+
+```
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Metrics_packages.png" width="250">
 
 #### Nodes and Dependencies Report packages
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Report_packages.png" width="350">
 
 #### PLA packages
+
+```java
+digraph G {
+    size= "2,2";
+    rotate = 180;
+    "package_X"[label="package_X",shape=ellipse,color=blue,fontcolor=black,style=""];
+    "package_Y"[label="package_Y",shape=ellipse, color="#FF0000", fontcolor=black];
+    "package_X" -> "package_Y" [color="#FF0000", font=6];
+    subgraph cluster_0{
+        label = "Variants";
+        "package_Y"
+    }
+    subgraph cluster_1{
+        label = "CORE" ;
+        "package_X"
+    }
+}
+```
+
+Visual representation created using [graphviz](http://graphviz.org/)
+
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/mergedgraph_packages.png" width="150">
 
 #### UML class diagram packages
+
+Visual representation created using [PlantUML](http://plantuml.com/)
+
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/umlclassdiagram_packages.png" width="130">
