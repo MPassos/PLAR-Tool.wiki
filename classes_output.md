@@ -47,10 +47,10 @@ Visual representation
 ```java
 @startuml
     skinparam class{
-        BackgroundColor<<Sim>> lightBlue
-        ArrowColor<<Sim>> Blue
-        BackgroundColor<<Var>> LightPink
-        ArrowColor<<Var>> Red
+        BackgroundColor <<Sim>> lightBlue
+        ArrowColor <<Sim>> Blue
+        BackgroundColor <<Var>> LightPink
+        ArrowColor <<Var>> Red
     }
     package Variants <<Rect>>{
         class Class_A <<Var>>
