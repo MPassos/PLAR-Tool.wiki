@@ -17,6 +17,27 @@ The PLAR-tool outputs are organized as follows:
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Report_classes.png" width="350">
 
 #### PLA classes
+```java
+digraph G {
+    size= "3,3";
+    rotate = 180;
+    "Class_A"[label="Class_A", color="#FF0000",fontcolor=black];
+    "Class_B"[label="Class_B",color=blue,fontcolor=black,style=""];
+    "Class_C"[label="Class_C", color="#FF0000", fontcolor=black];
+    "Class_A" -> "Class_B" [color="#FF0000", font=6];
+    "Class_B" -> "Class_C" [color="#FF0000", font=6];
+    subgraph cluster_0{
+        label = "Variants";
+        "Class_A"
+        "Class_C"
+    }
+    subgraph cluster_1{
+        label = "CORE" ;
+        "Class_B"
+    }
+}
+```
+
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/mergedgraph_classes.png" width="250">
 
 #### UML class diagram classes
