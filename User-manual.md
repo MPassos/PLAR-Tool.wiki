@@ -118,11 +118,9 @@ Visual representation of the extracted class information:
 
 
 ## Running the PLAR-tool
-Run the [PLAR-tool executable](https://github.com/MPassos/PLAR-Tool/releases). Follow the steps described in [this guideline](PLAR-tool).
+Run the [PLAR-tool executable](https://github.com/MPassos/PLAR-Tool/releases). Follow the steps described in [this guideline](PLAR-tool). Following, we present the recovered information both in packages and classes analysis.
 
 ### Extracted PLA, packages analysis
-TBD.
-
 The PLAR-tool outputs are organized as follows:
 - [Design Structure Matrix (DSM)](#dsm-packages);
 - [Metrics Report](#metrics-report);
@@ -134,8 +132,6 @@ The PLAR-tool outputs are organized as follows:
 TBD.
 
 ### Extracted PLA, classes analysis
-TBD.
-
 The PLAR-tool outputs are organized as follows:
 - [Design Structure Matrix (DSM)](#dsm-classes);
 - [Metrics Report](#metrics-report);
