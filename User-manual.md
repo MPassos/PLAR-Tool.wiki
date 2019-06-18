@@ -55,8 +55,9 @@ Next, we describe the *.tgf file with Variant_1 class information:
 1 2 2
 ```
 
-Visual representation of Variant_1
-<img>
+Visual representation of the extracted class information:
+
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Variant_1_classes.png" width="150">
 
 
 ## Variant_2 source code analysis and extraction
@@ -113,8 +114,9 @@ Next, we describe the *.tgf file with Variant_2 class information:
 1 2 1
 ```
 
-Visual representation of Variant_2
-<img>
+Visual representation of the extracted class information:
+
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Variant_2_classes.png" width="150">
 
 
 ## Merge with PLAR tool
