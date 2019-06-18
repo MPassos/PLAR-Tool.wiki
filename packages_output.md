@@ -12,9 +12,25 @@ The PLAR-tool outputs are organized as follows:
 #### Metrics Report packages
 
 ```java
+COMPONENT METRICS
+SSC: 0.5
+SVC: 0.5
+COMMON COMPONENTS TOTAL: 1
+VARIABILITY COMPONENTS TOTAL: 1
 
+RELATION METRICS
+RSSC: 0.0
+RSVC: 1.0
+COMMON RELATIONS TOTAL: 0
+VARIABILITY RELATIONS TOTAL: 1
+
+CRR FOR EACH COMPONENT
+package_X CRR: 100.0
+package_Y CRR: 50.0
+
+CRR FOR EACH RELATION
+package_X package_Y CRR: 50.0
 ```
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Metrics_packages.png" width="250">
 
 #### Nodes and Dependencies Report packages
 
