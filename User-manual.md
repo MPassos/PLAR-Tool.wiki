@@ -161,7 +161,7 @@ The PLAR-tool outputs are organized as follows:
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Report_classes.png" width="350">
 
 #### PLA classes
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/mergedgraph_classes.png" width="150">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/mergedgraph_classes.png" width="250">
 
 #### UML class diagram classes
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/umlclassdiagram_classes.png" width="130">
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/umlclassdiagram_classes.png" width="230">
