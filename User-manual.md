@@ -34,17 +34,19 @@ public class Class_B {
 
 ### Extracting the trivial graph (*.tgf) of Variant_1 with Stan4J
 TBD.
+We extract the information in packages and classes.
 
-Next, we describe the tgf file with  package information:
+Next, we describe the *.tgf file with Variant_1 package information:
 ```java
-
+1 package_X
+#
 ```
 
 Visual representation
 <img>
 
 
-Next, we describe the tgf file with Variant_1 class information:
+Next, we describe the *.tgf file with Variant_1 class information:
 ```java
 1 Class_A
 2 Class_B
@@ -88,10 +90,17 @@ public class Class_C {
 
 ### Extracting the trivial graph (*.tgf) of Variant_2 with Stan4J
 TBD.
+We extract the information in packages and classes.
 
+Next, we describe the *.tgf file with Variant_2 package information:
+```java
+1 package_X
+2 package_Y
+#
+1 2 2
+```
 
-
-Next, we describe the tgf file with Variant_2 class information:
+Next, we describe the *.tgf file with Variant_2 class information:
 ```java
 1 Class_B
 2 Class_C
