@@ -45,6 +45,21 @@ Visual representation created using [graphviz](http://graphviz.org/)
 
 #### UML class diagram packages
 
+```java
+@startuml
+    skinparam package{
+        BackgroundColor <<Sim>> lightBlue
+        ArrowColor <<Sim>> Blue
+        BackgroundColor <<Var>> lightPink
+        ArrowColor <<Var>> Red
+    }
+
+    package package_Y <<Var>>
+    package package_X <<Sim>>
+    package_X --> package_Y
+@enduml
+```
+
 Visual representation created using [PlantUML](http://plantuml.com/)
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/umlclassdiagram_packages.png" width="130">
