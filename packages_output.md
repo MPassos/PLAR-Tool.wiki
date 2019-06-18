@@ -17,7 +17,15 @@ The PLAR-tool outputs are organized as follows:
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Metrics_packages.png" width="250">
 
 #### Nodes and Dependencies Report packages
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Report_packages.png" width="350">
+
+```java
+Nodes:
+package_X - Game_1 Game_2 - appear(s) in 100% of the projects
+package_Y - Game_2 - appear(s) in 50% of the projects
+
+Dependencies:
+package_X package_Y - Game_2 - appear(s) in 50% of the projects
+```
 
 #### PLA packages
 
@@ -53,7 +61,6 @@ Visual representation created using [graphviz](http://graphviz.org/)
         BackgroundColor <<Var>> lightPink
         ArrowColor <<Var>> Red
     }
-
     package package_Y <<Var>>
     package package_X <<Sim>>
     package_X --> package_Y
