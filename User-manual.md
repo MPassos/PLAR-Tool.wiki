@@ -35,6 +35,24 @@ public class Class_B {
 ### Extracting the trivial graph (*.tgf) of Variant_1 with Stan4J
 TBD.
 
+Next, we describe the tgf file with package information:
+```java
+
+```
+
+Visual representation
+<img>
+
+
+Next, we describe the tgf file with class information:
+```java
+
+```
+
+Visual representation
+<img>
+
+
 
 ## Variant_2 source code analysis and extraction
 Following, we present the Variant_2 source code. _Class_B_ constructor calls the _zoo()_ method implemented by _Class\_C_.
