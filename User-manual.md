@@ -120,3 +120,28 @@ Visual representation of the extracted class information:
 ## Merge with PLAR tool
 Run the [PLAR-tool executable](https://github.com/MPassos/PLAR-Tool/releases). Follow the steps described in [this guideline](PLAR-tool).
 
+### Extracted PLA, packages analysis
+TBD.
+
+The PLAR-tool outputs are organized as follows:
+- [Design Structure Matrix (DSM)](#dsm-packages);
+- [Metrics Report](#metrics-report);
+- [Nodes and Dependencies Report](#nodes-and-dependencies-report);
+- [Product Line Architecture (PLA)](#pla);
+- [UML class diagram](#uml-class-diagram).
+
+#### DSM packages
+TBD.
+
+### Extracted PLA, classes analysis
+TBD.
+
+The PLAR-tool outputs are organized as follows:
+- [Design Structure Matrix (DSM)](#dsm-classes);
+- [Metrics Report](#metrics-report);
+- [Nodes and Dependencies Report](#nodes-and-dependencies-report);
+- [Product Line Architecture (PLA)](#pla);
+- [UML class diagram](#uml-class-diagram).
+
+#### DSM classes
+TBD.
