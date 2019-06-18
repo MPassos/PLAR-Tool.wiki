@@ -33,7 +33,6 @@ CRR FOR EACH RELATION
 Class_A Class_B CRR: 50.0
 Class_B Class_C CRR: 50.0
 ```
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Metrics_classes.png" width="250">
 
 #### Nodes and Dependencies Report classes
 ```java
