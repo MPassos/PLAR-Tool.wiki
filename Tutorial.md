@@ -22,4 +22,5 @@ Additional information:
 - Download the [PLAR-tool latest version.](https://github.com/MPassos/PLAR-Tool/releases)
 - Follow the steps described in [this guideline](plar-tool)
 
+## For more information
 This tutorial was helpful to you somehow? How can we improve it and provide information that you need? Please send your comments and suggestions to [Crescencio Lima](mailto:crescencio@gmail.com). 
