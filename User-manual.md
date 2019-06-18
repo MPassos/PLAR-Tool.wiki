@@ -2,7 +2,7 @@ We create a simple example is to illustrate our PLA recovery approach. Next, we 
 
 - [Variant_1 source code analysis and extraction](#variant_1-source-code-analysis-and-extraction)
 - [Variant_2 source code analysis and extraction](#variant_2-source-code-analysis-and-extraction)
-- [Merge](#merge)
+- [Running the PLAR-tool](#running-the-plar-tool)
 
 
 ## Variant_1 source code analysis and extraction
@@ -117,7 +117,7 @@ Visual representation of the extracted class information:
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Variant_2_classes.png" width="180">
 
 
-## Merge with PLAR tool
+## Running the PLAR-tool
 Run the [PLAR-tool executable](https://github.com/MPassos/PLAR-Tool/releases). Follow the steps described in [this guideline](PLAR-tool).
 
 ### Extracted PLA, packages analysis
