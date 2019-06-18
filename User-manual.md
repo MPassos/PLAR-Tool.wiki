@@ -118,4 +118,5 @@ Visual representation of the extracted class information:
 
 
 ## Merge with PLAR tool
-TBD.
+Run the [PLAR-tool executable](https://github.com/MPassos/PLAR-Tool/releases). Follow the steps described in [this guideline](PLAR-tool).
+
