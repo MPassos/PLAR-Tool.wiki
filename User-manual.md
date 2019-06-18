@@ -120,48 +120,5 @@ Visual representation of the extracted class information:
 ## Running the PLAR-tool
 Run the [PLAR-tool executable](https://github.com/MPassos/PLAR-Tool/releases). Follow the steps described in [this guideline](PLAR-tool). Following, we present the recovered information both in packages and classes analysis.
 
-### Extracted PLA, packages analysis
-The PLAR-tool outputs are organized as follows:
-- [Design Structure Matrix (DSM)](#dsm-packages);
-- [Metrics Report](#metrics-report-packages);
-- [Nodes and Dependencies Report](#nodes-and-dependencies-report-packages);
-- [Product Line Architecture (PLA)](#pla-packages);
-- [UML class diagram](#uml-class-diagram-packages).
-
-#### DSM packages
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/DSM_packages.png" width="150">
-
-#### Metrics Report packages
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Metrics_packages.png" width="250">
-
-#### Nodes and Dependencies Report packages
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Report_packages.png" width="350">
-
-#### PLA packages
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/mergedgraph_packages.png" width="150">
-
-#### UML class diagram packages
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/umlclassdiagram_packages.png" width="130">
-
-### Extracted PLA, classes analysis
-The PLAR-tool outputs are organized as follows:
-- [Design Structure Matrix (DSM)](#dsm-classes);
-- [Metrics Report](#metrics-report-classes);
-- [Nodes and Dependencies Report](#nodes-and-dependencies-report-classes);
-- [Product Line Architecture (PLA)](#pla-classes);
-- [UML class diagram](#uml-class-diagram-classes).
-
-#### DSM classes
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/DSM_classes.png" width="150">
-
-#### Metrics Report classes
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Metrics_classes.png" width="250">
-
-#### Nodes and Dependencies Report classes
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Report_classes.png" width="350">
-
-#### PLA classes
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/mergedgraph_classes.png" width="250">
-
-#### UML class diagram classes
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/umlclassdiagram_classes.png" width="230">
+### [Extracted PLA, packages analysis](packages_output)
+### [Extracted PLA, classes analysis](classes_output)
