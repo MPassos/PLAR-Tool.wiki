@@ -11,6 +11,16 @@ The PLAR-tool outputs are organized as follows:
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/DSM_classes.png" width="150">
 
 #### Metrics Report classes
+```java
+Nodes:
+Class_A - Game_1 - appear(s) in 50% of the projects
+Class_B - Game_1 Game_2 - appear(s) in 100% of the projects
+Class_C - Game_2 - appear(s) in 50% of the projects
+
+Dependencies:
+Class_A Class_B - Game_1 - appear(s) in 50% of the projects
+Class_B Class_C - Game_2 - appear(s) in 50% of the projects
+```
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Metrics_classes.png" width="250">
 
 #### Nodes and Dependencies Report classes
