@@ -120,5 +120,5 @@ Visual representation of the extracted class information:
 ## Running the PLAR-tool
 Run the [PLAR-tool executable](https://github.com/MPassos/PLAR-Tool/releases). Follow the steps described in [this guideline](PLAR-tool). Following, we present the recovered information both in packages and classes analysis.
 
-### [Extracted PLA, packages analysis](packages_output)
-### [Extracted PLA, classes analysis](classes_output)
+- [Extracted PLA, packages analysis](packages_output)
+- [Extracted PLA, classes analysis](classes_output)
