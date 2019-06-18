@@ -38,7 +38,32 @@ digraph G {
 }
 ```
 
+Visual representation
+
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/mergedgraph_classes.png" width="250">
 
 #### UML class diagram classes
+
+```java
+@startuml
+    skinparam class{
+        BackgroundColor<<Sim>> lightBlue
+        ArrowColor<<Sim>> Blue
+        BackgroundColor<<Var>> LightPink
+        ArrowColor<<Var>> Red
+    }
+    package Variants <<Rect>>{
+        class Class_A <<Var>>
+        class Class_C <<Var>>
+    }
+    package CORE <<Rect>>{
+        class Class_B <<Sim>>
+    }
+    Class_A --> Class_B
+    Class_B --> Class_C
+@enduml
+```
+
+Visual representation
+
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/umlclassdiagram_classes.png" width="230">
