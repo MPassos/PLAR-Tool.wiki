@@ -31,7 +31,32 @@ public class Class_B {
 ```
 
 ## Variant_2 source code analysis and extraction
-TBD.
+Following, we present the Variant_2 source code. _Class_B_ constructor calls the _zoo()_ method implemented by _Class\_C_.
+
+```java
+package package_X;
+import package_Y.*;
+
+public class Class_B {
+	private int test_2;
+	public Class_B(Class_C C){
+		test_2 = C.zoo(); }
+	
+	int foo(){
+		return 0; }
+}
+```
+
+Next, we describe Variant_2 implementation of _Class_C_. We organised the development project in two packages, _package_X_ and _package_Y_.
+
+```java
+package package_Y;
+
+public class Class_C {
+	public int zoo(){
+		return 1; }
+}
+````
 
 ## Merge with PLAR tool
 TBD.
