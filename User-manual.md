@@ -123,13 +123,25 @@ Run the [PLAR-tool executable](https://github.com/MPassos/PLAR-Tool/releases). F
 ### Extracted PLA, packages analysis
 The PLAR-tool outputs are organized as follows:
 - [Design Structure Matrix (DSM)](#dsm-packages);
-- [Metrics Report](#metrics-report);
-- [Nodes and Dependencies Report](#nodes-and-dependencies-report);
-- [Product Line Architecture (PLA)](#pla);
-- [UML class diagram](#uml-class-diagram).
+- [Metrics Report](#metrics-report-packages);
+- [Nodes and Dependencies Report](#nodes-and-dependencies-report-packages);
+- [Product Line Architecture (PLA)](#pla-packages);
+- [UML class diagram](#uml-class-diagram-packages).
 
 #### DSM packages
-TBD.
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/DSM_packages.png" width="180">
+
+#### Metrics Report packages
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Metrics_packages.png" width="180">
+
+#### Nodes and Dependencies Report packages
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Report_packages.png" width="180">
+
+#### PLA packages
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/mergedgraph_packages" width="180">
+
+#### UML class diagram packages
+<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/umlclassdiagram_packages" width="180">
 
 ### Extracted PLA, classes analysis
 The PLAR-tool outputs are organized as follows:
