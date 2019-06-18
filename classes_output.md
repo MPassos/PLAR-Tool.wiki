@@ -25,7 +25,6 @@ Dependencies:
 Class_A Class_B - Game_1 - appear(s) in 50% of the projects
 Class_B Class_C - Game_2 - appear(s) in 50% of the projects
 ```
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Report_classes.png" width="350">
 
 #### PLA classes
 ```java
