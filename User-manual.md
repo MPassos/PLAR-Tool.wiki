@@ -32,7 +32,7 @@ public class Class_B {
 }
 ```
 
-### Extracting Variant_1 the trivial graph (*.tgf) with Stan4J
+### Extracting the trivial graph (*.tgf) of Variant_1 with Stan4J
 TBD.
 
 
@@ -66,7 +66,7 @@ public class Class_C {
 }
 ```
 
-### Extracting Variant_2 the trivial graph (*.tgf) with Stan4J
+### Extracting the trivial graph (*.tgf) of Variant_2 with Stan4J
 TBD.
 
 ## Merge with PLAR tool
