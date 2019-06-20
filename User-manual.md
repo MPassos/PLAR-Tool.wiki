@@ -41,7 +41,7 @@ Next, we describe the *.tgf file with Variant_1 package information:
 #
 ```
 
-Visual representation of the extracted package information:
+Visual representation of the extracted package information created with Stan4J:
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Variant_1_packages.png" width="150">
 
