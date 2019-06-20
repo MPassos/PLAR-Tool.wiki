@@ -54,7 +54,7 @@ Next, we describe the *.tgf file with Variant_1 class information:
 1 2 2
 ```
 
-Visual representation of the extracted class information:
+Visual representation of the extracted class information created with Stan4J:
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Variant_1_classes.png" width="180">
 
@@ -100,7 +100,7 @@ Next, we describe the *.tgf file with Variant_2 package information:
 1 2 2
 ```
 
-Visual representation of the extracted package information:
+Visual representation of the extracted package information created with Stan4J:
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Variant_2_packages.png" width="150">
 
@@ -112,7 +112,7 @@ Next, we describe the *.tgf file with Variant_2 class information:
 1 2 1
 ```
 
-Visual representation of the extracted class information:
+Visual representation of the extracted class information created with Stan4J:
 
 <img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Variant_2_classes.png" width="180">
 
