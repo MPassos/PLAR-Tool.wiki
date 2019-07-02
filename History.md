@@ -1,4 +1,4 @@
-We started developing the PLAR tool based on the Ph.D research from Crescencio Lima. We identified some research gaps to address using a PLA recovery tool. In this way, Mateus Passos master research focused on developing the PLAR tool.
+We started developing the PLAR tool based on the Ph.D. research from Crescencio Lima. We identified some research gaps to address using a PLA recovery tool. In this way, Mateus Passos master research focused on developing the PLAR tool.
 
 - Workshop on Theses and Dissertations of CBSoft (WTDSoft 2014) September 28 - October 03, 2014, Maceió, BA, Brazil, we presented the PLAR tool first draft;
 
