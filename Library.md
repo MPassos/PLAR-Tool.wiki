@@ -14,14 +14,14 @@ We published the following papers using the PLAR tool:
 - XIII Brazilian Conference on Software: Theory and Practice (CBSOFT) tool section 2017
 ```
 @inproceedings{Cardoso2017,
-	author = {Mateus Passos Soares Cardoso and Crescencio Lima and Christina Chavez and Ivan do Carmo Machado},
-	title = {{PLAR Tool – A Sofware Product Line Architecture Recovery Tool}},
+	author    = {Mateus Passos Soares Cardoso and Crescencio Lima and Christina Chavez and Ivan do Carmo Machado},
+	title     = {{PLAR Tool – A Sofware Product Line Architecture Recovery Tool}},
 	booktitle = {8th Brazilian Conference on Software: Theory and Practice - Tool Session},
 	publisher = {Sociedade Brasileira de Computação – SBC},
 	ISBN = {978-85-7669-397-0},
         url       = {https://doi.org/10.1109/SBCARS.2015.15},
         doi       = {10.1109/SBCARS.2015.15},
-	year = {2017}
+	year      = {2017}
 }	
 ```
 
