@@ -18,7 +18,7 @@ We published the following papers using the PLAR tool:
 	title     = {{PLAR Tool – A Sofware Product Line Architecture Recovery Tool}},
 	booktitle = {8th Brazilian Conference on Software: Theory and Practice - Tool Session},
 	publisher = {Sociedade Brasileira de Computação – SBC},
-	ISBN = {978-85-7669-397-0},
+	ISBN      = {978-85-7669-397-0},
         url       = {https://doi.org/10.1109/SBCARS.2015.15},
         doi       = {10.1109/SBCARS.2015.15},
 	year      = {2017}
@@ -67,4 +67,22 @@ We published the following papers using the PLAR tool:
 }
 ```
 
-- JBCS 2019
+- Journal of the Brazilian Computer Society (JBCS) 2019
+```
+@article{Lima2019,
+  author    = {Crescencio Lima and Wesley KG Assun{\c{c}}{\~a}o and Jabier Martinez and William Mendon{\c{c}}a 
+and Ivan C Machado and Christina FG Chavez},
+  title     = {Product line architecture recovery with outlier filtering in software families: the Apo-Games case study},
+  journal   = {Journal of the Brazilian Computer Society},
+  year      = {2019},
+  month     = {Jun},
+  day       = {24},
+  volume    = {25},
+  number    = {1},
+  pages     = {7},
+  issn      = {1678-4804},
+  doi       = {10.1186/s13173-019-0088-4},
+  url       = {https://doi.org/10.1186/s13173-019-0088-4}
+}
+
+```
