@@ -27,7 +27,16 @@ We published the following papers using the PLAR tool:
 
 - 11th SBCARS 2017
 ```
-
+@inproceedings{Cardoso2017,
+  author    = {Mateus Passos Soares Cardoso and Crescencio Lima and Eduardo Santana de Almeida and Ivan do Carmo Machado and Christina von Flach G. Chavez},
+  title     = {Investigating the variability impact on the recovery of software product line architectures: an exploratory study},
+  booktitle = {Proceedings of the 11th Brazilian Symposium on Software Components, Architectures and Reuse},
+  pages     = {12:1--12:10},
+  year      = {2017},
+  url       = {https://doi.org/10.1145/3132498.3133835},
+  doi       = {10.1145/3132498.3133835},
+  publisher = {{ACM}}
+}
 ```
 
 - SPLC 2018 challenge
