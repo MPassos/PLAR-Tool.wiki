@@ -53,5 +53,18 @@ We published the following papers using the PLAR tool:
 }
 ```
 
-- SBCARS 2018
+- 12nd SBCARS 2018
+```
+@inproceedings{Lima2018B,
+  author    = {Crescencio Lima and Wesley K. G. Assun{\c{c}}{\~{a}}o and Jabier Martinez and Ivan do Carmo Machado and Christina von Flach G. Chavez and Willian D. F. Mendon{\c{c}}a},
+  title     = {Towards an Automated Product Line Architecture Recovery: The Apo-Games Case Study},
+  booktitle = {Proceedings of the {XII} Brazilian Symposium on Software Components, Architectures, and Reuse},
+  pages     = {33--42},
+  year      = {2018},
+  url       = {https://doi.org/10.1145/3267183.3267187},
+  doi       = {10.1145/3267183.3267187},
+  publisher = {{ACM}}
+}
+```
+
 - JBCS 2019
