@@ -3,10 +3,7 @@ We published the following papers using the PLAR tool:
 - 9th Brazilian Symposium on Components, Architectures and Reuse Software (SBCARS) 2015
 ```
 @inproceedings{Lima-Neto2015,
-  author    = {Crescencio Rodrigues Lima-Neto and
-               Mateus Passos Soares Cardoso and
-               Christina von Flach Garcia Chavez and
-               Eduardo Santana de Almeida},
+  author    = {Crescencio Rodrigues Lima-Neto and Mateus Passos Soares Cardoso and Christina von Flach Garcia Chavez and Eduardo Santana de Almeida},
   title     = {Initial Evidence for Understanding the Relationship between Product Line Architecture and Software Architecture Recovery},
   booktitle = {2015 {IX} Brazilian Symposium on Components, Architectures and Reuse Software},
   pages     = {40--49},
