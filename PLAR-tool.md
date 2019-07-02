@@ -81,7 +81,139 @@ TBD.
 ### Metrics Report
 TBD.
 
-<img src="https://github.com/MPassos/PLAR-Tool/blob/master/tutorial_images/Screen_Shot_08_5.png" width="450">
+```java
+COMPONENT METRICS
+
+SSC:0.6
+
+SVC:0.4
+
+COMMON COMPONENTS TOTAL:9
+
+VARIABILITY COMPONENTS TOTAL:6
+
+RELATION METRICS
+
+RSSC:0.41025642
+
+RSVC:0.5897436
+
+COMMON RELATIONS TOTAL:16
+
+VARIABILITY RELATIONS TOTAL:23
+
+CRR FOR EACH COMPONENT
+
+CycleWorkSpace CRR:38.064514
+
+Edge CRR:80.645164
+
+EdgeIfc CRR:100.0
+
+EdgeIter CRR:100.0
+
+FinishTimeWorkSpace CRR:46.451614
+
+GlobalVarsWrapper CRR:15.483871
+
+Graph CRR:100.0
+
+Main CRR:100.0
+
+Neighbor CRR:100.0
+
+NeighborIfc CRR:100.0
+
+NumberWorkSpace CRR:61.935486
+
+Vertex CRR:100.0
+
+VertexIter CRR:100.0
+
+WorkSpace CRR:100.0
+
+WorkSpaceTranspose CRR:46.451614
+
+CRR FOR EACH RELATION
+
+CycleWorkSpace Vertex CRR:38.064514
+
+CycleWorkSpace WorkSpace CRR:38.064514
+
+Edge EdgeIfc CRR:80.645164
+
+Edge Neighbor CRR:61.290325
+
+Edge Vertex CRR:80.645164
+
+EdgeIfc Vertex CRR:100.0
+
+EdgeIter EdgeIfc CRR:100.0
+
+FinishTimeWorkSpace Vertex CRR:46.451614
+
+FinishTimeWorkSpace WorkSpace CRR:46.451614
+
+Graph Edge CRR:61.290325
+
+Graph EdgeIfc CRR:100.0
+
+Graph EdgeIter CRR:61.290325
+
+Graph Neighbor CRR:100.0
+
+Graph NumberWorkSpace CRR:61.935486
+
+Graph Vertex CRR:100.0
+
+Graph VertexIter CRR:100.0
+
+Graph WorkSpace CRR:100.0
+
+Graph FinishTimeWorkSpace CRR:46.451614
+
+Graph WorkSpaceTranspose CRR:46.451614
+
+Graph CycleWorkSpace CRR:38.064514
+
+Main Graph CRR:100.0
+
+Main Vertex CRR:100.0
+
+Main VertexIter CRR:100.0
+
+Neighbor Edge CRR:61.290325
+
+Neighbor Vertex CRR:100.0
+
+Neighbor EdgeIfc CRR:38.709675
+
+Neighbor NeighborIfc CRR:38.709675
+
+NumberWorkSpace Vertex CRR:61.935486
+
+NumberWorkSpace WorkSpace CRR:61.935486
+
+Vertex EdgeIfc CRR:61.290325
+
+Vertex EdgeIter CRR:61.290325
+
+Vertex GlobalVarsWrapper CRR:15.483871
+
+Vertex Neighbor CRR:100.0
+
+Vertex VertexIter CRR:100.0
+
+Vertex WorkSpace CRR:100.0
+
+VertexIter Vertex CRR:100.0
+
+WorkSpace Vertex CRR:100.0
+
+WorkSpaceTranspose Vertex CRR:46.451614
+
+WorkSpaceTranspose WorkSpace CRR:46.451614
+```
 
 ...
 
