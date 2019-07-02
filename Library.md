@@ -39,6 +39,19 @@ We published the following papers using the PLAR tool:
 }
 ```
 
-- SPLC 2018 challenge
+- 22nd International Systems and Software Product Line Conference (SPLC) 2018 challenge
+```
+@inproceedings{Lima2018,
+  author    = {Crescencio Lima and Ivan do Carmo Machado and Eduardo Santana de Almeida and Christina von Flach G. Chavez},
+  title     = {Recovering the product line architecture of the apo-games},
+  booktitle = {Proceeedings of the 22nd International Systems and Software Product Line Conference},
+  pages     = {289--293},
+  year      = {2018},
+  url       = {https://doi.org/10.1145/3233027.3236398},
+  doi       = {10.1145/3233027.3236398}
+  publisher = {{ACM}}
+}
+```
+
 - SBCARS 2018
 - JBCS 2019
